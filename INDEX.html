@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Cebu Effect</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", Arial, sans-serif;
+      color: #2a2a2a;
+      background: #f6f2ec;
+    }
+
+    h1, h2, h3 {
+      margin: 0;
+      letter-spacing: 1px;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    /* HERO */
+    .hero {
+      height: 100vh;
+      background: linear-gradient(
+          rgba(0,0,0,0.4),
+          rgba(0,0,0,0.4)
+        ),
+        url("hero-cebu.jpg") center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: #f2eee8;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.5rem, 5vw, 4rem);
+    }
+
+    .hero span {
+      display: block;
+      font-size: 1rem;
+      letter-spacing: 3px;
+      margin-bottom: 15px;
+      opacity: 0.85;
+    }
+
+    /* SLOGAN */
+    .slogan {
+      padding: 80px 0;
+      background: linear-gradient(to bottom, #e28b3f, #f2b36d);
+      text-align: center;
+    }
+
+    .slogan h2 {
+      font-size: 2rem;
+      color: #2a2a2a;
+    }
+
+    /* TOURS */
+    .tours {
+      padding: 80px 0;
+      background: #fff;
+    }
+
+    .tour-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .tour-card {
+      background: linear-gradient(to bottom, #f2b36d, #e28b3f);
+      padding: 30px;
+      border-radius: 16px;
+      color: #2a2a2a;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    .tour-card h3 {
+      margin-bottom: 10px;
+    }
+
+    .tour-card p {
+      font-size: 0.9rem;
+      line-height: 1.5;
+    }
+
+    /* CTA */
+    .cta {
+      padding: 100px 0;
+      background: linear-gradient(
+        rgba(0,0,0,0.5),
+        rgba(0,0,0,0.5)
+      ),
+      url("cta-cebu.jpg") center/cover no-repeat;
+      text-align: center;
+      color: #f2eee8;
+    }
+
+    .cta h2 {
+      font-size: 2.2rem;
+      margin-bottom: 20px;
+    }
+
+    .cta button {
+      background: #f2eee8;
+      color: #2a2a2a;
+      border: none;
+      padding: 15px 40px;
+      font-size: 1rem;
+      border-radius: 40px;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    .cta button:hover {
+      background: #2a2a2a;
+      color: #f2eee8;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #2a2a2a;
+      color: #f2eee8;
+      text-align: center;
+      padding: 40px 0;
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div>
+      <span>THE CEBU EFFECT</span>
+      <h1>Explore Cebu</h1>
+    </div>
+  </section>
+
+  <!-- SLOGAN -->
+  <section class="slogan">
+    <div class="container">
+      <h2>Creating Memories, One Journey at a Time.</h2>
+    </div>
+  </section>
+
+  <!-- TOURS -->
+  <section class="tours">
+    <div class="container">
+      <h2>Best City Tour in Cebu?</h2>
+
+      <div class="tour-grid">
+        <div class="tour-card">
+          <h3>City Tour 1</h3>
+          <p>Discover heritage landmarks, architecture, and the cultural heart of Cebu.</p>
+        </div>
+
+        <div class="tour-card">
+          <h3>City Tour 2</h3>
+          <p>Experience scenic viewpoints, temples, gardens, and vibrant city life.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="container">
+      <h2>Start your Cebu adventure now</h2>
+      <button>Book Now</button>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 The Cebu Effect · +63 962 556 0179 · thecebueffect@gmail.com</p>
+  </footer>
+
+</body>
+</html>
